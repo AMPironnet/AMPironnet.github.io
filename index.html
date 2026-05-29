@@ -38,6 +38,27 @@
     }
   }
 }
+
+@media only screen and (max-width: 768px) and (orientation: landscape) {
+  body::before {
+    content: "Please rotate your phone back to portrait mode.";
+    position: fixed;
+    inset: 0;
+    background: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    font-size: 24px;
+    z-index: 9999;
+  }
+
+  body {
+    overflow: hidden;
+  }
+}
     </style>
     <!-- END SPLIDE -->
     <style>
