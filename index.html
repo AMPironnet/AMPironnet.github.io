@@ -1,30 +1,34 @@
 <!doctype html>
-<html lang="en" class="h-100" data-bs-theme="auto">
+<html lang="nl" class="h-100" data-bs-theme="auto">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="" />
     <meta
       name="author"
-      content="Mark Otto, Jacob Thornton, and Bootstrap contributors"
+      content="Anne-Madeleine Pironnet"
     />
     <meta name="generator" content="Astro v5.13.2" />
-    <title>Cover Template · Bootstrap v5.3</title>
+    <title>Anne-Madeleine Pironnet</title>
  
     <script src="js/color-modes.js"></script>
     <link href="css/bootstrap.min.css" rel="stylesheet" />
     <meta name="theme-color" content="#712cf9" />
     <link href="cover.css" rel="stylesheet" />
-
+    
     <!-- SPLIDE -->
     <script src=" https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js "></script>
     <link href=" https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css " rel="stylesheet">
     <style>
-      .splide__slide img {
-        width: auto;
-        height: 75vh;
-        
-      }
+      .splide__slide {
+  height: 75vh;
+}
+
+.splide__slide img {
+  width: auto;
+  height: 100%;
+  object-fit: cover;
+}
     </style>
     <!-- END SPLIDE -->
     <style>
@@ -106,10 +110,12 @@
       <main class="h-100 w-100">
         <div class="info-website">
           <h1>Website under construction</h1>
-          <p class="lead">
-            Meer info - Plus d'info
-            /info/
-          </p>        
+          <div class="lead" id="contact">
+            <p class="mb-0">Voor meer info - Plus d'info</p>
+            <a href="#" class="text-white" id="emailLink">Loading email...</a><br/>
+            <a href="#" class="text-white" id="phoneLink">Loading phone...</a><br/>
+            <small id="address"></small>            
+          </div>        
         </div>
 
         <section class="splide h-75" aria-label="Slide show">
@@ -327,5 +333,6 @@
         splide.mount();
       } );
     </script>
+    <script src="contact.js"></script>
   </body>
 </html>
